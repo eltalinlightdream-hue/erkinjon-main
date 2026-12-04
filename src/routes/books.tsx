@@ -54,6 +54,14 @@ const BOOKS: Book[] = [
     skill: "Writing",
     file: "/books%20and%20sources/project%200.32.pdf",
   },
+  {
+    id: "book-4",
+    title: "CEFR Writing — Recent Exam Questions & Ideas",
+    description:
+      "Ten CEFR Multilevel writing sets from recent Uzbekistan exams — each with the full question (Task 1.1, Task 1.2 and Part 2), three alternative B2 answer plans, language chunks, and a Part 2 brainstorming page you complete yourself.",
+    skill: "Writing",
+    file: "/books%20and%20sources/cefr-writing-recent-exam-questions.pdf",
+  },
 ];
 // ────────────────────────────────────────────────────────────────────────
 
