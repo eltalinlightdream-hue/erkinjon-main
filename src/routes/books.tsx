@@ -62,6 +62,33 @@ const BOOKS: Book[] = [
     skill: "Writing",
     file: "/books%20and%20sources/cefr-writing-recent-exam-questions.pdf",
   },
+  {
+    id: "book-5",
+    title: "Reading Passages Collection — Volume 1",
+    description:
+      "103 IELTS Academic Reading Passage 1s in real exam format. Each passage runs two pages with its questions after it — 20 minutes apiece — and the back of the book holds the answers, a keyword table per test, and the passage with every answer location highlighted.",
+    skill: "Reading",
+    cover: "/book-covers/reading-passages-vol-1.jpg",
+    file: "/books%20and%20sources/reading-passages-collection-vol-1.pdf",
+  },
+  {
+    id: "book-6",
+    title: "Reading Passages Collection — Volume 2",
+    description:
+      "100 IELTS Academic Reading Passage 2s in real exam format — the same two-page passage, questions, answers, keyword tables and highlighted answer locations, at the step up in difficulty that Passage 2 brings.",
+    skill: "Reading",
+    cover: "/book-covers/reading-passages-vol-2.jpg",
+    file: "/books%20and%20sources/reading-passages-collection-vol-2.pdf",
+  },
+  {
+    id: "book-7",
+    title: "Reading Passages Collection — Volume 3",
+    description:
+      "81 IELTS Academic Reading Passage 3s — the hardest passage of the test — in real exam format, with answers, keyword tables and the passage marked up to show where each answer was hiding.",
+    skill: "Reading",
+    cover: "/book-covers/reading-passages-vol-3.jpg",
+    file: "/books%20and%20sources/reading-passages-collection-vol-3.pdf",
+  },
 ];
 // ────────────────────────────────────────────────────────────────────────
 
