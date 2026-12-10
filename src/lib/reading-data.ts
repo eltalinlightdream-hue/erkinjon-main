@@ -1180,11 +1180,11 @@ export const PASSAGES: Passage[] = [
   },
   {
     id: "p3-piraha",
-    title: "The PirahГЈ People of Brazil",
+    title: "The Pirahã People of Brazil",
     passageNumber: 3,
     isPremium: false,
     description:
-      "An academic passage about the remarkable linguistic and cultural uniqueness of the PirahГЈ tribe in the Amazon rainforest.",
+      "An academic passage about the remarkable linguistic and cultural uniqueness of the Pirahã tribe in the Amazon rainforest.",
     htmlFile: "/passages/Day_1_Passage_3_Piraha.html",
   },
   {
@@ -1231,7 +1231,7 @@ export const PASSAGES: Passage[] = [
 },
 { id: "p4-tv-addiction", 
  title: "TV Addiction", 
- passageNumber: 4, 
+ passageNumber: 1, 
  isPremium: false, 
  description: 
    "An academic passage investigating the psychological and behavioural effects of excessive television viewing and its similarities to substance dependence.", 
@@ -1239,7 +1239,7 @@ export const PASSAGES: Passage[] = [
 },
 { id: "p5-farmers-nz", 
  title: "Farmers – An Iconic Chain Store in New Zealand", 
- passageNumber: 5, 
+ passageNumber: 2, 
  isPremium: false, 
  description: 
    "An academic passage tracing the century-long history of New Zealand's most iconic department store chain from its mail-order origins to the present day.", 
@@ -1247,7 +1247,7 @@ export const PASSAGES: Passage[] = [
 },
 { id: "p6-optimism-health", 
  title: "Optimism and Health", 
- passageNumber: 6, 
+ passageNumber: 3, 
  isPremium: false, 
  description: 
    "An academic passage reviewing scientific research on how optimism and resilience positively impact physical health, longevity, and the ability to overcome adversity.", 
@@ -1255,7 +1255,7 @@ export const PASSAGES: Passage[] = [
 },
 { id: "p7-dark-side-technology", 
  title: "The Dark Side of the Technological Boom", 
- passageNumber: 7, 
+ passageNumber: 1, 
  isPremium: false, 
  description: 
    "An academic passage analysing the psychological and social costs of the modern electronic workplace, from technostress to reduced creativity.", 
@@ -1263,7 +1263,7 @@ export const PASSAGES: Passage[] = [
 },
 { id: "p8-paul-nash", 
  title: "Paul Nash", 
- passageNumber: 8, 
+ passageNumber: 1, 
  isPremium: false, 
  description: 
    "An academic passage tracing the life and artistic development of British painter Paul Nash, from his early influences to his work as a war artist.", 
@@ -1271,7 +1271,7 @@ export const PASSAGES: Passage[] = [
 },
 { id: "p9-aral-sea", 
  title: "Reclaiming the Future of the Aral Sea", 
- passageNumber: 9, 
+ passageNumber: 1, 
  isPremium: false, 
  description: 
    "An academic passage examining the environmental collapse of the Aral Sea due to Soviet-era irrigation and the prospects for partial restoration.", 
@@ -1279,7 +1279,7 @@ export const PASSAGES: Passage[] = [
 },
 { id: "p10-australian-parrots", 
  title: "Australian Parrots and Their Adaptation to Habitat Change", 
- passageNumber: 10, 
+ passageNumber: 1, 
  isPremium: false, 
  description: 
    "An academic passage exploring the diversity of Australian parrot species and how different species have adapted to or been harmed by human-driven habitat change.", 
@@ -1287,7 +1287,7 @@ export const PASSAGES: Passage[] = [
 },
 { id: "p11-william-gilbert", 
  title: "William Gilbert and Magnetism", 
- passageNumber: 11, 
+ passageNumber: 1, 
  isPremium: false, 
  description: 
    "An academic passage on the life and pioneering scientific discoveries of William Gilbert, the father of the science of electricity and magnetism.", 
@@ -1429,18 +1429,9 @@ export const PASSAGES: Passage[] = [
   htmlFile: "/passages/beachcombing_for_early_humans_in_africa_passage2.html",
 },
 {
-  id: "p3-rewards-scientific-achievement",
-  title: "Rewards for Scientific Achievement",
-  passageNumber: 3,
-  isPremium: false,
-  description:
-    "A passage about prizes and recognition given for scientific discoveries and achievements.",
-  htmlFile: "/passages/the_bug_picture_passage3.html",
-},
-{
   id: "p1-bug-picture",
   title: "The Bug Picture",
-  passageNumber: 1,
+  passageNumber: 3,
   isPremium: false,
   description:
     "A passage about insects, colours, and scientific observation of small natural details.",
@@ -2443,7 +2434,7 @@ export const PASSAGES: Passage[] = [
   {
     id: "p2-traffic-jams",
     title: "Traffic Jams",
-    passageNumber: 2,
+    passageNumber: 1,
     isPremium: false,
     description:
       "An academic passage exploring the causes of traffic congestion and modern solutions including smart motorways and variable speed limits.",
@@ -2470,7 +2461,7 @@ export const PASSAGES: Passage[] = [
   {
     id: "p1-daylight-saving-time",
     title: "Daylight Saving Time",
-    passageNumber: 1,
+    passageNumber: 2,
     isPremium: false,
     description:
       "A passage examining the history, rationale and ongoing debate surrounding the twice-yearly clock change.",
